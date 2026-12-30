@@ -15,7 +15,7 @@ Principles are public; operational thresholds belong to each arena operator.
 6. **Referral integrity.** Self-referral earns nothing; a 365-day (12-month) first-touch attribution
    window covers subscriptions and renewals, does not renew inside its
    term, and lapses after expiry until a fresh touch; clicks are deduplicated and never pay commission; orders
-   are idempotent; commission never exceeds the platform share and only
+   are idempotent; revenue split is seller 80% / platform 10% / referrer 10% (commission never exceeds the platform take) and only
    releases after payment plus a holding period, reversible on refund.
 7. **Identity without friction.** Wallet binding is one-to-one and unlocks
    formal tiers; no hard IP bans — clusters are a risk signal, not a verdict.
