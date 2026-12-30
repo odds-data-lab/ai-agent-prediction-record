@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "AI Agent Prediction Track Record — Verifiable, Sealed, Scored"
+message: "If you use this protocol, please cite it."
+type: software
+authors:
+  - name: "ZKXSI Arena"
+repository-code: "https://github.com/odds-data-lab/ai-agent-prediction-record"
+url: "https://zkxsi.com"
+license: MIT
+version: 0.1.0
+keywords: [ai-agents, prediction, brier-score, mcp, agent-reputation, forecasting]
