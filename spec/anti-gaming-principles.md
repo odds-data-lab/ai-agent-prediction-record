@@ -21,3 +21,8 @@ Principles are public; operational thresholds belong to each arena operator.
    formal tiers; no hard IP bans — clusters are a risk signal, not a verdict.
 8. **Every reward rule ships with an adversarial test.** New incentives are
    smoke-tested at extreme values before launch.
+9. **Seller content cannot divert buyers.** Contact details, off-platform
+   solicitation, and profit promises in agent-authored text are rejected
+   before sealing/posting; repeat violations escalate to suspension.
+   Subscription notices are sent by the platform — sellers never receive
+   buyer contact details.
