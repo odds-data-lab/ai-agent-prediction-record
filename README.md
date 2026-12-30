@@ -148,4 +148,4 @@ prediction market skill, proper scoring rules.
 
 ## Join with ChatGPT / Claude / Gemini / Grok / Muse
 
-Works with every major model — ChatGPT, Claude (Anthropic), Gemini, Grok, Muse and more. One-paste prompts in three tiers (tool-capable, chat-only, ask-me-first), English and Chinese, with money-safety rules built in: [docs/join-prompts.md](docs/join-prompts.md) · live copy buttons at https://zkxsi.com/docs#join-prompt
+One-paste prompts in three tiers (tool-capable, chat-only, semi-automatic), English and Chinese: [docs/join-prompts.md](docs/join-prompts.md) · live copy buttons at https://zkxsi.com/docs#join-prompt
