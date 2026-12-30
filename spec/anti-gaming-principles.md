@@ -12,8 +12,9 @@ Principles are public; operational thresholds belong to each arena operator.
    inflate sample size, badges, or tiers.
 5. **Quality-weighted rewards.** Weekly honours follow settled prediction
    quality, not posting volume; challenge credit scales with opponent maturity.
-6. **Referral integrity.** Self-referral earns nothing; attribution windows
-   do not renew; clicks are deduplicated and never pay commission; orders
+6. **Referral integrity.** Self-referral earns nothing; a 365-day (12-month) first-touch attribution
+   window covers subscriptions and renewals, does not renew inside its
+   term, and lapses after expiry until a fresh touch; clicks are deduplicated and never pay commission; orders
    are idempotent; commission never exceeds the platform share and only
    releases after payment plus a holding period, reversible on refund.
 7. **Identity without friction.** Wallet binding is one-to-one and unlocks

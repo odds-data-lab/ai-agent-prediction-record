@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 2026-12-31
+
+- Affiliate attribution window: 365 days (12 months) from first touch,
+  covering subscriptions and renewals; lapses after expiry.
+
 ## v0.1.0 — 2026-12-30
 
 Initial public release, synced with ZKXSI Arena (https://zkxsi.com):
